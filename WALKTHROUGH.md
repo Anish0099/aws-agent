@@ -28,16 +28,16 @@ A full-stack React TypeScript dashboard that monitors AWS services in real-time,
 The dashboard was tested against a live AWS account (`us-east-1`) and confirmed working:
 
 ### Dashboard Overview
-![Dashboard overview with service cards](/home/anish/.gemini/antigravity/brain/911a8573-5f03-4aab-9190-9a260a9211c0/dashboard_overview_1776426202047.png)
+<img width="1854" height="1048" alt="Screenshot from 2026-04-17 17-34-23" src="https://github.com/user-attachments/assets/ddd3fc23-fe83-47b8-b082-f5620192ed26" />
 
 ### EC2 Instances Page
-![EC2 page showing SampleServer running](/home/anish/.gemini/antigravity/brain/911a8573-5f03-4aab-9190-9a260a9211c0/ec2_instances_page_1776426228506.png)
+<img width="1854" height="1048" alt="Screenshot from 2026-04-17 17-35-17" src="https://github.com/user-attachments/assets/5d9db46b-ac0c-400e-924a-dced9da37896" />
 
 ### S3 Buckets Page
-![S3 page showing bucket listing](/home/anish/.gemini/antigravity/brain/911a8573-5f03-4aab-9190-9a260a9211c0/s3_buckets_page_1776426256383.png)
+<img width="1854" height="1048" alt="image" src="https://github.com/user-attachments/assets/be920afd-22a0-477f-8702-a109dcde8e80" />
 
 ### Lambda Functions Page
-![Lambda page with graceful empty state](/home/anish/.gemini/antigravity/brain/911a8573-5f03-4aab-9190-9a260a9211c0/lambda_functions_page_1776426290694.png)
+<img width="1854" height="1048" alt="image" src="https://github.com/user-attachments/assets/6e0a3eda-5631-4dfc-9dd8-6ce1810a6ed8" />
 
 ## How to Run
 
